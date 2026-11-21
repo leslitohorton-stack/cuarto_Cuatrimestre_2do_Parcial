@@ -1,0 +1,35 @@
+public class Main {
+    public static void main (String[] args){
+
+    }
+    public class Alumno{
+        public String matricula ="";
+        public String nombre="";
+        public float calificacion= 0.00f;
+        public String plantel="";
+        public char genero='a';
+        public String curp ="";
+        public String carrera="";
+        public boolean estatus=true;
+
+        public void comer (){
+            System.out.println("estoy comiendo");
+        }
+        public boolean estudiar (){
+            return true;
+        }
+        public void beber(){
+            System.out.println("yo tomo");
+        }
+        public void caminar (){
+            System.out.println("yo camino");
+        }
+        public float obtenerCalificacion(){
+            return 10.0f;
+        }
+        public boolean leer (){
+            return true;
+        }
+
+    }
+}
